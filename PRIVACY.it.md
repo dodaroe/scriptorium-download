@@ -63,4 +63,4 @@ Se inserisci nomi o contatti di altri (editori, lettori di prova), restano nei t
 
 ## Contatti e modifiche
 
-L'autore non conserva dati sugli utenti, salvo quelli che gli arrivano da PayPal se doni e quelli che gli scrivi tu. Per domande o per i tuoi diritti (accesso, rettifica, cancellazione, reclamo al Garante per la protezione dei dati personali) scrivi a emanueledodaro@gmail.com. Se l'app cambia il modo in cui tratta i dati, questa informativa viene aggiornata con la nuova data.
+L'autore non conserva dati sugli utenti, salvo quelli che gli arrivano da PayPal se doni e quelli che gli scrivi tu. Per domande o per i tuoi diritti (accesso, rettifica, cancellazione, reclamo al Garante per la protezione dei dati personali) scrivi a scriptorium@emanueledodaro.com. Se l'app cambia il modo in cui tratta i dati, questa informativa viene aggiornata con la nuova data.

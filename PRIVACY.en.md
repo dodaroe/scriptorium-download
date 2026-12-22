@@ -63,4 +63,4 @@ If you enter names or contacts of others (publishers, beta readers), they stay i
 
 ## Contact and changes
 
-The author keeps no data about users, except what PayPal passes on if you donate and what you write to the author. For questions or to exercise your rights (access, correction, erasure, complaint to the data protection authority) write to emanueledodaro@gmail.com. If the app changes how it handles data, this notice is updated with a new date.
+The author keeps no data about users, except what PayPal passes on if you donate and what you write to the author. For questions or to exercise your rights (access, correction, erasure, complaint to the data protection authority) write to scriptorium@emanueledodaro.com. If the app changes how it handles data, this notice is updated with a new date.
