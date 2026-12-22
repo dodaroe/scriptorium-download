@@ -13,7 +13,7 @@ Last updated: 22 December 2026. Scriptorium belongs to Emanuele Dodaro.
 - Books, chapters, cards, pictures, earlier versions, progress, backups and settings. They are files in the app's folder, not encrypted: whoever can use your device with your user can read them.
 - What you write for publishing: for example name, address, phone and e-mail for the legal deposit, the list of publishers you sent a book to, the comments of beta readers.
 - The sales reports you import: they stay on that device only.
-- The keys of the AI assistant and the Google sign-in: in a protected store, encrypted with the tools of Windows, Android or Linux. They never go into the books or to Drive.
+- The keys of the AI assistant and the Google sign-in: in a protected store, encrypted with the tools of Windows, Android, Linux or Mac. They never go into the books or to Drive.
 
 If Android backup is on, the system may copy the app's data (books, settings, legal deposit data) to your Google account. Keys, the Drive sign-in and sales are excluded. It is an Android feature, which you can turn off in the phone settings.
 
@@ -58,11 +58,9 @@ If you enter names or contacts of others (publishers, beta readers), they stay i
 ## Deleting your data
 
 - In the app you can delete books and cards, remove the AI keys and disconnect Drive: do it before uninstalling.
-- On Android, uninstalling deletes the app's data from the device. On Windows and Linux uninstalling leaves them: to remove them delete the data folder (Windows: %APPDATA%\it.dodaro\scriptorium; Linux: ~/.local/share/it.dodaro.scriptorium).
+- On Android, uninstalling deletes the app's data from the device. On Windows, Linux and Mac uninstalling leaves them: to remove them delete the data folder (Windows: %APPDATA%\it.dodaro\scriptorium; Linux: ~/.local/share/it.dodaro.scriptorium; Mac: ~/Library/Application Support/it.dodaro.scriptorium).
 - You delete the files on Google Drive from your Drive.
 
 ## Contact and changes
 
-The author keeps no data about users, except what PayPal passes on if you donate and what you write to the author. For questions or to exercise your rights (access, correction, erasure, complaint to the data protection authority) use the contacts published on the official Scriptorium page. If the app changes how it handles data, this notice is updated with a new date.
-
-E-mail: emanueledodaro@gmail.com
+The author keeps no data about users, except what PayPal passes on if you donate and what you write to the author. For questions or to exercise your rights (access, correction, erasure, complaint to the data protection authority) write to emanueledodaro@gmail.com. If the app changes how it handles data, this notice is updated with a new date.

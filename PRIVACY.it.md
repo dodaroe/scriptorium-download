@@ -13,7 +13,7 @@ Ultimo aggiornamento: 22 dicembre 2026. Scriptorium è di Emanuele Dodaro.
 - Libri, capitoli, schede, immagini, versioni precedenti, progressi, copie di sicurezza e impostazioni. Sono file nella cartella dell'app, non cifrati: chi può usare il tuo dispositivo con il tuo utente può leggerli.
 - Quello che scrivi per la pubblicazione: per esempio nome, indirizzo, telefono ed e-mail per il deposito legale, l'elenco degli editori a cui hai proposto un libro, i commenti dei lettori di prova.
 - I resoconti di vendita che importi: restano solo su quel dispositivo.
-- Le chiavi dell'assistente IA e l'accesso a Google: nell'archivio protetto, cifrato con gli strumenti di Windows, Android o Linux. Non finiscono nei libri né su Drive.
+- Le chiavi dell'assistente IA e l'accesso a Google: nell'archivio protetto, cifrato con gli strumenti di Windows, Android, Linux o Mac. Non finiscono nei libri né su Drive.
 
 Se su Android è attivo il backup di Android, il sistema può copiare i dati dell'app (libri, impostazioni, dati del deposito) nel tuo account Google. Le chiavi, l'accesso a Drive e le vendite sono escluse. È una funzione di Android, che puoi spegnere nelle impostazioni del telefono.
 
@@ -58,11 +58,9 @@ Se inserisci nomi o contatti di altri (editori, lettori di prova), restano nei t
 ## Cancellare i tuoi dati
 
 - Nell'app puoi eliminare libri e schede, rimuovere le chiavi IA e scollegare Drive: fallo prima di disinstallare.
-- Su Android la disinstallazione cancella i dati dell'app dal dispositivo. Su Windows e Linux la disinstallazione li lascia: per toglierli elimina la cartella dei dati (Windows: %APPDATA%\it.dodaro\scriptorium; Linux: ~/.local/share/it.dodaro.scriptorium).
+- Su Android la disinstallazione cancella i dati dell'app dal dispositivo. Su Windows, Linux e Mac la disinstallazione li lascia: per toglierli elimina la cartella dei dati (Windows: %APPDATA%\it.dodaro\scriptorium; Linux: ~/.local/share/it.dodaro.scriptorium; Mac: ~/Library/Application Support/it.dodaro.scriptorium).
 - I file su Google Drive li elimini tu dal tuo Drive.
 
 ## Contatti e modifiche
 
-L'autore non conserva dati sugli utenti, salvo quelli che gli arrivano da PayPal se doni e quelli che gli scrivi tu. Per domande o per i tuoi diritti (accesso, rettifica, cancellazione, reclamo al Garante per la protezione dei dati personali) usa i contatti pubblicati nella pagina ufficiale di Scriptorium. Se l'app cambia il modo in cui tratta i dati, questa informativa viene aggiornata con la nuova data.
-
-E-mail: emanueledodaro@gmail.com
+L'autore non conserva dati sugli utenti, salvo quelli che gli arrivano da PayPal se doni e quelli che gli scrivi tu. Per domande o per i tuoi diritti (accesso, rettifica, cancellazione, reclamo al Garante per la protezione dei dati personali) scrivi a emanueledodaro@gmail.com. Se l'app cambia il modo in cui tratta i dati, questa informativa viene aggiornata con la nuova data.
