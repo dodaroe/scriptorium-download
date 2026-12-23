@@ -16,7 +16,7 @@
 | Fedora 39 o più recente | `scriptorium-….x86_64.rpm` |
 | Altre distribuzioni Linux recenti | `Scriptorium-…-x86_64.AppImage` oppure `scriptorium-…-linux-x86_64.tar.gz` |
 
-Windows può mostrare un avviso perché il programma non ha ancora una firma digitale: scegli «Ulteriori informazioni» e poi «Esegui comunque». Su Mac la prima volta l'app viene bloccata perché non è registrata presso Apple: apri Impostazioni di Sistema > Privacy e sicurezza, premi «Apri comunque» e poi «Apri». Android chiede di consentire l'installazione da questa fonte. Per ora su Android il collegamento a Google Drive non è ancora attivo per tutti: arriverà a breve. Su Mac non è disponibile in questa versione. Su Linux serve un portachiavi attivo (GNOME Keyring o KWallet). Il file `SHA256SUMS.txt` serve a controllare che i file siano quelli originali.
+Windows può mostrare un avviso perché il programma non ha ancora una firma digitale: scegli «Ulteriori informazioni» e poi «Esegui comunque». Su Mac la prima volta l'app viene bloccata perché non è registrata presso Apple: apri Impostazioni di Sistema > Privacy e sicurezza, premi «Apri comunque» e poi «Apri». Android chiede di consentire l'installazione da questa fonte. Su Mac il collegamento a Google Drive non è disponibile in questa versione. Su Linux serve un portachiavi attivo (GNOME Keyring o KWallet). Il file `SHA256SUMS.txt` serve a controllare che i file siano quelli originali.
 
 - Pagina ufficiale: <https://www.emanueledodaro.com/scriptorium/>
 - [Licenza d'uso](LICENSE): si usa gratis, anche per scrivere libri che vendi. Il programma e il suo codice sono di proprietà di Emanuele Dodaro; qui ci sono solo i pacchetti, non il codice.
@@ -25,6 +25,6 @@ Windows può mostrare un avviso perché il programma non ha ancora una firma dig
 
 ---
 
-**In English.** Scriptorium is a free program to write, typeset and prepare novels and sagas for publication, for Windows, Mac, Android and Linux. [Download the latest version](https://github.com/dodaroe/scriptorium-download/releases/latest). On Android the Google Drive connection is not yet available to everybody; on Mac it is not available in this version. The first time, Mac blocks the app because it is not registered with Apple: open System Settings > Privacy & Security and choose «Open Anyway». On Linux a keyring (GNOME Keyring or KWallet) must be running. The app speaks English, French, German, Spanish and Italian. See the [licence](LICENSE) (Italian and English) and the [privacy notice](PRIVACY.en.md). This repository holds the packages only, not the source code.
+**In English.** Scriptorium is a free program to write, typeset and prepare novels and sagas for publication, for Windows, Mac, Android and Linux. [Download the latest version](https://github.com/dodaroe/scriptorium-download/releases/latest). On Mac the Google Drive connection is not available in this version. The first time, Mac blocks the app because it is not registered with Apple: open System Settings > Privacy & Security and choose «Open Anyway». On Linux a keyring (GNOME Keyring or KWallet) must be running. The app speaks English, French, German, Spanish and Italian. See the [licence](LICENSE) (Italian and English) and the [privacy notice](PRIVACY.en.md). This repository holds the packages only, not the source code.
 
 © 2026 Emanuele Dodaro
