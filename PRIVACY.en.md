@@ -10,7 +10,7 @@ Last updated: 24 December 2026. Scriptorium belongs to Emanuele Dodaro.
 
 ## What stays on your device
 
-- Books, chapters, cards, pictures, earlier versions, progress, backups and settings. They are files in the app's folder, not encrypted: whoever can use your device with your user can read them.
+- Books, chapters, cards, story architecture, comments, pictures, earlier versions, progress, backups and settings. They are files in the app's folder, not encrypted: whoever can use your device with your user can read them.
 - What you write for publishing: for example name, address, phone and e-mail for the legal deposit, the list of publishers you sent a book to, the comments of beta readers.
 - The sales reports you import: they stay on that device only.
 - The conversations with the AI assistant beside the text: on that device only. They do not go into the books, to Google Drive, into the app's backups or into Android backup. You can delete them one by one.
@@ -40,8 +40,8 @@ Scriptorium's use and transfer to any other app of information received from Goo
 ## AI assistant (optional)
 
 - It works with your own key. The app sends the request directly to the service you choose: Anthropic (api.anthropic.com), OpenAI (api.openai.com) or Google Gemini (generativelanguage.googleapis.com). The author of the app does not see it.
-- Only when you ask, the texts needed for that request are sent: for example the scene or chapter, cards and the memory of the saga, the book's data, pictures to retouch. For a translation, the text of the whole book. The signature and contacts of publisher proposals are not sent.
-- In the conversation beside the text, each message also sends the last exchanges (your requests and the answers), with the text you are working on and the cards.
+- Only when you ask, the texts needed for that request are sent: for example the scene or chapter, cards and the memory of the saga, the story architecture (premise, themes, setting, conflict, structure, plots), the book's data, pictures to retouch. For a translation, the text of the whole book. The signature and contacts of publisher proposals are not sent.
+- In the conversation beside the text, each message also sends the last exchanges (your requests and the answers), with the text you are working on, the cards and the story architecture. The comments you write on the text are not sent.
 - Each service keeps and uses data under its own terms. As of 22 December 2026, according to their pages: results of Claude batch translations stay available for 29 days; OpenAI does not use API data to train models by default and keeps monitoring logs for up to 30 days; Gemini keeps requests for up to 55 days on a paid plan and 1 day on the free one. For apps offered in Europe, Google requires the paid Gemini service.
 - Privacy notices: anthropic.com/legal/privacy, openai.com/policies/privacy-policy, policies.google.com/privacy.
 

@@ -10,7 +10,7 @@ Ultimo aggiornamento: 24 dicembre 2026. Scriptorium è di Emanuele Dodaro.
 
 ## Cosa resta sul tuo dispositivo
 
-- Libri, capitoli, schede, immagini, versioni precedenti, progressi, copie di sicurezza e impostazioni. Sono file nella cartella dell'app, non cifrati: chi può usare il tuo dispositivo con il tuo utente può leggerli.
+- Libri, capitoli, schede, architettura della storia, commenti, immagini, versioni precedenti, progressi, copie di sicurezza e impostazioni. Sono file nella cartella dell'app, non cifrati: chi può usare il tuo dispositivo con il tuo utente può leggerli.
 - Quello che scrivi per la pubblicazione: per esempio nome, indirizzo, telefono ed e-mail per il deposito legale, l'elenco degli editori a cui hai proposto un libro, i commenti dei lettori di prova.
 - I resoconti di vendita che importi: restano solo su quel dispositivo.
 - Le conversazioni con l'assistente IA accanto al testo: solo su quel dispositivo. Non vanno nei libri, su Google Drive, nelle copie di sicurezza dell'app né nel backup di Android. Puoi cancellarle una per una.
@@ -40,8 +40,8 @@ L'uso e il trasferimento a qualunque altra applicazione delle informazioni ricev
 ## Assistente IA (facoltativo)
 
 - Funziona con la tua chiave. L'app manda la richiesta direttamente al servizio che scegli: Anthropic (api.anthropic.com), OpenAI (api.openai.com) o Google Gemini (generativelanguage.googleapis.com). L'autore dell'app non la vede.
-- Solo quando lo chiedi, vengono mandati i testi necessari a quella richiesta: per esempio la scena o il capitolo, schede e memoria della saga, i dati del libro, le immagini da ritoccare. Per una traduzione, il testo di tutto il libro. La firma e i contatti delle proposte agli editori non vengono mandati.
-- Nella conversazione accanto al testo, con ogni messaggio vengono mandati anche gli ultimi scambi (le tue richieste e le risposte), oltre al testo su cui lavori e alle schede.
+- Solo quando lo chiedi, vengono mandati i testi necessari a quella richiesta: per esempio la scena o il capitolo, schede e memoria della saga, l'architettura della storia (premessa, temi, ambientazione, conflitto, struttura, trame), i dati del libro, le immagini da ritoccare. Per una traduzione, il testo di tutto il libro. La firma e i contatti delle proposte agli editori non vengono mandati.
+- Nella conversazione accanto al testo, con ogni messaggio vengono mandati anche gli ultimi scambi (le tue richieste e le risposte), oltre al testo su cui lavori, alle schede e all'architettura della storia. I commenti che scrivi sul testo non vengono mandati.
 - Ogni servizio conserva e usa i dati secondo le sue condizioni. Al 22 dicembre 2026, secondo le loro pagine: i risultati delle traduzioni a lotti di Claude restano disponibili 29 giorni; OpenAI di norma non usa i dati delle API per addestrare i modelli e conserva i registri di controllo fino a 30 giorni; Gemini conserva le richieste fino a 55 giorni con un piano a pagamento e 1 giorno con quello gratuito. Per chi offre app in Europa, Google chiede di usare Gemini a pagamento.
 - Informative: anthropic.com/legal/privacy, openai.com/policies/privacy-policy, policies.google.com/privacy.
 
