@@ -1,6 +1,6 @@
 # Scriptorium privacy notice
 
-Last updated: 24 December 2026. Scriptorium belongs to Emanuele Dodaro.
+Last updated: 25 December 2026. Scriptorium belongs to Emanuele Dodaro.
 
 ## In short
 
@@ -40,7 +40,7 @@ Scriptorium's use and transfer to any other app of information received from Goo
 ## AI assistant (optional)
 
 - It works with your own key. The app sends the request directly to the service you choose: Anthropic (api.anthropic.com), OpenAI (api.openai.com) or Google Gemini (generativelanguage.googleapis.com). The author of the app does not see it.
-- Only when you ask, the texts needed for that request are sent: for example the scene or chapter, cards and the memory of the saga, the story architecture (premise, themes, setting, conflict, structure, plots), the book's data, pictures to retouch. For a translation, the text of the whole book. The signature and contacts of publisher proposals are not sent.
+- Only when you ask, the texts needed for that request are sent: for example the scene or chapter, cards and the memory of the saga, the story architecture (premise, themes, setting, conflict, structure, plots), the book's data, pictures to retouch. In Settings → AI assistant you can stop cards and architecture from being sent from that device; the name of the card you ask about and, in translations, the names whose translation you decided may still be sent. For a translation, the text of the whole book. The signature and contacts of publisher proposals are not sent.
 - In the conversation beside the text, each message also sends the last exchanges (your requests and the answers), with the text you are working on, the cards and the story architecture. The comments you write on the text are not sent.
 - Each service keeps and uses data under its own terms. As of 22 December 2026, according to their pages: results of Claude batch translations stay available for 29 days; OpenAI does not use API data to train models by default and keeps monitoring logs for up to 30 days; Gemini keeps requests for up to 55 days on a paid plan and 1 day on the free one. For apps offered in Europe, Google requires the paid Gemini service.
 - Privacy notices: anthropic.com/legal/privacy, openai.com/policies/privacy-policy, policies.google.com/privacy.

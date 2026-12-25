@@ -1,6 +1,6 @@
 # Informativa sulla privacy di Scriptorium
 
-Ultimo aggiornamento: 24 dicembre 2026. Scriptorium è di Emanuele Dodaro.
+Ultimo aggiornamento: 25 dicembre 2026. Scriptorium è di Emanuele Dodaro.
 
 ## In breve
 
@@ -40,7 +40,7 @@ L'uso e il trasferimento a qualunque altra applicazione delle informazioni ricev
 ## Assistente IA (facoltativo)
 
 - Funziona con la tua chiave. L'app manda la richiesta direttamente al servizio che scegli: Anthropic (api.anthropic.com), OpenAI (api.openai.com) o Google Gemini (generativelanguage.googleapis.com). L'autore dell'app non la vede.
-- Solo quando lo chiedi, vengono mandati i testi necessari a quella richiesta: per esempio la scena o il capitolo, schede e memoria della saga, l'architettura della storia (premessa, temi, ambientazione, conflitto, struttura, trame), i dati del libro, le immagini da ritoccare. Per una traduzione, il testo di tutto il libro. La firma e i contatti delle proposte agli editori non vengono mandati.
+- Solo quando lo chiedi, vengono mandati i testi necessari a quella richiesta: per esempio la scena o il capitolo, schede e memoria della saga, l'architettura della storia (premessa, temi, ambientazione, conflitto, struttura, trame), i dati del libro, le immagini da ritoccare. In Impostazioni → Assistente IA puoi impedire che schede e architettura vengano mandate da quel dispositivo; restano possibili il nome della scheda su cui fai una richiesta e, nelle traduzioni, i nomi di cui hai deciso come tradurli. Per una traduzione, il testo di tutto il libro. La firma e i contatti delle proposte agli editori non vengono mandati.
 - Nella conversazione accanto al testo, con ogni messaggio vengono mandati anche gli ultimi scambi (le tue richieste e le risposte), oltre al testo su cui lavori, alle schede e all'architettura della storia. I commenti che scrivi sul testo non vengono mandati.
 - Ogni servizio conserva e usa i dati secondo le sue condizioni. Al 22 dicembre 2026, secondo le loro pagine: i risultati delle traduzioni a lotti di Claude restano disponibili 29 giorni; OpenAI di norma non usa i dati delle API per addestrare i modelli e conserva i registri di controllo fino a 30 giorni; Gemini conserva le richieste fino a 55 giorni con un piano a pagamento e 1 giorno con quello gratuito. Per chi offre app in Europa, Google chiede di usare Gemini a pagamento.
 - Informative: anthropic.com/legal/privacy, openai.com/policies/privacy-policy, policies.google.com/privacy.
